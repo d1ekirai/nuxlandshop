@@ -1,0 +1,6 @@
+name: WebVerify
+version: '1.0'
+main: com.nuxland.webverify.WebVerifyPlugin
+api-version: '1.20'
+description: Delivers web verification codes to players in-game
+author: Nuxland

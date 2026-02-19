@@ -1,0 +1,9 @@
+mysql:
+  host: "mysql4.joinserver.xyz"
+  port: 3306
+  database: "s475091_minecraft_shop"
+  username: "u475091_7uXzWpa84r"
+  password: "mydAIR!4Okm04L!LkBvQRZEG"
+
+# How often to check for pending codes (in seconds)
+check-interval: 3
